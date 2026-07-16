@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>if(window.top===window)location.replace('app.html');</script>
+  <script>document.addEventListener('DOMContentLoaded',()=>{const a=document.querySelector('audio');a.autoplay=true;a.play().catch(()=>{});});</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#e95688" />
+  <title>Happy Birthday My Queen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root { --pink:#ef5d8d; --deep:#7d2346; --cream:#fff6f3; --gold:#f9c868; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; overflow-x:hidden; color:var(--deep); background:var(--cream); font-family:'Alexandria', sans-serif; }
+    .hero { min-height:100vh; position:relative; isolation:isolate; display:grid; place-items:center; padding:42px 20px 54px; overflow:hidden; background:radial-gradient(circle at 18% 20%,#ffd8e4 0 7%,transparent 24%),radial-gradient(circle at 82% 12%,#ffe8b3 0 5%,transparent 21%),linear-gradient(135deg,#fff9f7,#ffdce7 54%,#ffeaba); }
+    .hero::before { content:''; position:absolute; inset:0; z-index:-2; opacity:.13; background-image:radial-gradient(#9d3159 1px,transparent 1px); background-size:19px 19px; }
+    .glow { width:430px;height:430px; position:absolute; top:43%; left:50%; transform:translate(-50%,-50%); border-radius:50%; background:#fff; opacity:.46; filter:blur(10px); z-index:-1; }
+    .topline { position:absolute; top:23px; left:0; right:0; text-align:center; color:#b13964; font-family:'Great Vibes',cursive; direction:ltr; font-size:clamp(2rem,5vw,3.8rem); letter-spacing:1px; animation:drop .8s ease both; }
+    .content { max-width:850px; text-align:center; margin-top:55px; animation:rise 1s .2s ease both; }
+    .eyebrow { display:inline-flex; align-items:center; gap:10px; color:#b13a61; font-size:.82rem; letter-spacing:.03em; }
+    .eyebrow::before,.eyebrow::after { content:'✦'; color:var(--gold); }
+    h1 { margin:14px 0 8px; font-size:clamp(2rem,5.4vw,4.4rem); letter-spacing:-.07em; line-height:1.25; font-weight:700; }
+    .subtitle { margin:0; font-size:clamp(.95rem,2vw,1.13rem); color:#a74768; }
+    .cake { width:220px; height:179px; margin:21px auto 18px; position:relative; filter:drop-shadow(0 19px 14px rgba(129,39,77,.18)); animation:float 3.2s ease-in-out infinite; }
+    .plate { position:absolute; width:208px; height:17px; background:#fff; border-radius:50%; left:6px; bottom:0; box-shadow:inset 0 -5px 0 #e8b7c7,0 8px 3px rgba(130,41,71,.15); }
+    .cake-body { position:absolute; width:170px; height:96px; bottom:11px; left:25px; border-radius:8px 8px 23px 23px; background:repeating-linear-gradient(90deg,#ee6995 0 16px,#f983aa 16px 29px); border:4px solid #fff1f4; }
+    .cake-body::before { content:''; position:absolute; top:-18px; left:-4px; right:-4px; height:29px; border-radius:50%; background:radial-gradient(ellipse at center,#fff8f8 0 54%,#ffb3cc 56% 61%,#fff8f8 63%); }
+    .frosting { position:absolute; width:170px; height:26px; left:25px; bottom:83px; background:#fff9fb; border-radius:50% 50% 10px 10px; z-index:2; }
+    .frosting::after { content:'♥  ♥  ♥'; position:absolute; inset:-1px 0 auto; color:#e85282; font-size:13px; letter-spacing:25px; text-align:center; transform:translateX(-8px); }
+    .candle { position:absolute; width:12px; height:46px; bottom:108px; left:104px; border-radius:3px; background:repeating-linear-gradient(45deg,#ffd364 0 5px,#fff5cc 5px 10px); z-index:3; }
+    .flame { position:absolute; width:17px;height:26px; bottom:151px; left:102px; background:linear-gradient(#fff8a2,#ffae42 55%,#ed664c); border-radius:70% 30% 70% 30%; transform:rotate(45deg); animation:flicker .75s infinite alternate; box-shadow:0 0 20px #ffbf52; }
+    .message { max-width:780px; margin:0 auto; padding:27px clamp(20px,5vw,43px); background:rgba(255,255,255,.66); border:1px solid rgba(255,255,255,.9); border-radius:26px; box-shadow:0 20px 55px rgba(139,41,77,.13); backdrop-filter:blur(7px); font-size:clamp(.9rem,1.7vw,1.05rem); line-height:2.15; }
+    .message p { margin:0; }
+    .message p + p { margin-top:14px; }
+    .heart { color:#e74577; font-size:1.15em; letter-spacing:3px; direction:ltr; display:inline-block; animation:pulse 1.2s infinite; }
+    .scroll { display:inline-flex; align-items:center; gap:9px; margin-top:27px; font-size:.8rem; color:#ad476a; text-decoration:none; }
+    .scroll span { height:25px;width:16px;border:1.5px solid #ca6a88;border-radius:10px; display:inline-block; position:relative; }
+    .scroll span::after { content:''; width:3px;height:6px; background:#ca6a88; position:absolute; left:5px;top:4px;border-radius:2px; animation:scroll 1.4s infinite; }
+    .call-link { display:inline-flex; align-items:center; gap:10px; margin-top:20px; padding:13px 23px; border-radius:999px; color:#fff; background:linear-gradient(135deg,#ef5d8d,#c63e6b); box-shadow:0 11px 20px rgba(191,47,94,.26); text-decoration:none; font-size:.9rem; font-weight:600; transition:transform .25s,box-shadow .25s; }
+    .call-link:hover { transform:translateY(-3px) scale(1.02); box-shadow:0 15px 26px rgba(191,47,94,.32); }
+    .music { width:min(100%,330px); margin:18px auto 0; padding:10px 13px; border-radius:18px; background:rgba(255,255,255,.62); box-shadow:0 10px 25px rgba(139,41,77,.1); }
+    .music-label { display:block; margin-bottom:7px; color:#ad476a; font-size:.75rem; }
+    .music audio { width:100%; height:34px; display:block; }
+    .confetti { position:absolute; top:-20px; width:10px;height:16px; border-radius:2px; opacity:.8; animation:fall linear infinite; }
+    .confetti:nth-of-type(1){left:7%;background:#ef5d8d;animation-duration:8s}.confetti:nth-of-type(2){left:17%;background:#f7c967;animation-duration:11s;animation-delay:-4s}.confetti:nth-of-type(3){left:31%;background:#8dcbb0;animation-duration:9s;animation-delay:-2s}.confetti:nth-of-type(4){left:52%;background:#e888aa;animation-duration:12s;animation-delay:-5s}.confetti:nth-of-type(5){left:69%;background:#f3bd42;animation-duration:8.5s;animation-delay:-3s}.confetti:nth-of-type(6){left:88%;background:#9c6cc4;animation-duration:10s;animation-delay:-1s}.confetti:nth-of-type(7){left:96%;background:#ed6f9a;animation-duration:13s;animation-delay:-7s}
+    @keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}} @keyframes drop{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}} @keyframes float{50%{transform:translateY(-10px)}} @keyframes flicker{to{transform:rotate(38deg) scale(.88,1.1)}} @keyframes pulse{50%{transform:scale(1.18)}} @keyframes fall{to{transform:translateY(110vh) rotate(620deg)}} @keyframes scroll{to{transform:translateY(9px);opacity:0}}
+    @media (max-width:520px){.hero{padding-inline:14px}.topline{top:15px}.content{margin-top:54px}.cake{transform:scale(.86);margin-block:10px}.message{border-radius:19px;line-height:2.05}.scroll{margin-top:20px}}
+  </style>
+</head>
+<body>
+  <main class="hero" id="home">
+    <i class="confetti"></i><i class="confetti"></i><i class="confetti"></i><i class="confetti"></i><i class="confetti"></i><i class="confetti"></i><i class="confetti"></i>
+    <div class="glow"></div>
+    <div class="topline">Happy Birthday My Queen</div>
+    <section class="content">
+      <div class="eyebrow">يوم مميز لأجمل ملوكه</div>
+      <h1>كل سنة وإنتِ طيبة يا أحلى حكاية</h1>
+      <p class="subtitle">شمعة جديدة… وفرحة أكبر… وحب أكتر</p>
+      <div class="cake" aria-label="Birthday cake"><div class="flame"></div><div class="candle"></div><div class="frosting"></div><div class="cake-body"></div><div class="plate"></div></div>
+      <article class="message">
+        <p>كل سنه وانت طيبه يحبيبتي وعقبال مليون سنه يارب وكل سنه وانت اجمل وأحلى دكتوره ف حياتي وربنا يخليكي ليا يحبيبي وميحرمنيش منك أبدا وكل سنه واحنا مع بعض ويارب دايما مع بعض العمر كله ي اجمل ملوكه ف الدنيا دا اول عيد ميلاد ليكي واحنا مع بعض ويارب السنه دي وكل السنين الجايه مع بعض وربنا يديم ضحكتك الحلوه ومتفارقش وشك القمر دا ويارب يبعد عنك اي حاجه تضايقك ويحميكي يكتكوته يسكر وكل سنه وانت اجمل حاجه حصلتلي وكل سنه وانت اقرب حد ل قلبي وهتفضلي اقرب حد لقلبي وجودك ف حياتي عمره ما كان حاجه عاديه</p>
+        <p>كل سنه وانت بخير ي اجمل عيد ميلاد ف الدنيا و ي اجمل بنت شافتها عيني<br>بحبك يكتكوته <span class="heart">♥♥♥♥</span></p>
+      </article>
+      <a class="call-link" href="first-call.html">☏ <span>أول مكالمة</span></a>
+      <div class="music"><span class="music-label">♫ أغنيتنا</span><audio controls preload="metadata"><source src="img/Amr%20Diab%20-%20Habibty%20Malak%20%28Official%20Lyric%20Video%29%20%20%28%D9%83%D9%84%D9%85%D8%A7%D8%AA%29%20%D8%B9%D9%85%D8%B1%D9%88%20%D8%AF%D9%8A%D8%A7%D8%A8%20-%20%D8%AD%D8%A8%DB%8C%D8%A8%D8%AA%D9%8A%20%D9%85%D9%84%D8%A7%D9%83.mp3" type="audio/mpeg">متصفحك لا يدعم تشغيل الصوت.</audio></div>
+     
+    </section>
+  </main>
+<script>const music=document.querySelector('audio'),saved=+sessionStorage.getItem('birthdayMusicTime');if(saved)music.currentTime=saved;music.ontimeupdate=()=>sessionStorage.setItem('birthdayMusicTime',music.currentTime);music.onplay=()=>sessionStorage.setItem('birthdayMusicPlaying','1');music.onpause=()=>sessionStorage.setItem('birthdayMusicPlaying','0');if(sessionStorage.getItem('birthdayMusicPlaying')==='1')music.play().catch(()=>{});</script></body>
+</html>
